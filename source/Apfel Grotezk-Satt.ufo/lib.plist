@@ -217,6 +217,7 @@
       <string>Uacute</string>
       <string>Ucircumflex</string>
       <string>Udieresis</string>
+      <string>Ubreve</string>
       <string>Ugrave</string>
       <string>Uhungarumlaut</string>
       <string>Umacron</string>
@@ -325,6 +326,7 @@
       <string>uacute</string>
       <string>ucircumflex</string>
       <string>udieresis</string>
+      <string>ubreve</string>
       <string>ugrave</string>
       <string>uhungarumlaut</string>
       <string>umacron</string>

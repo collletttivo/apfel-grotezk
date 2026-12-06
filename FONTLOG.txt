@@ -13,6 +13,11 @@ at collletttivo@gmail.com
 
 ChangeLog
 
+5 Dec 2026 (v.2.100) Siarhiej Lisoŭski
+- Added Ubreve and ubreve (U+016C, U+016D) for Belarusian Latin (Łacinka)
+- Built with fontmake; outlines and hinting of all existing glyphs kept from v2.000,
+  Ubreve/ubreve composed from the original hinted U/u and breve
+
 31 Nov 2019 (v.1.000) Collletttivo
 - Initial release
 

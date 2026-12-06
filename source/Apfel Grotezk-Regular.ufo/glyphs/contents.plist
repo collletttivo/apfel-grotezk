@@ -188,6 +188,8 @@
     <string>U_circumflex.glif</string>
     <key>Udieresis</key>
     <string>U_dieresis.glif</string>
+    <key>Ubreve</key>
+    <string>U_breve.glif</string>
     <key>Ugrave</key>
     <string>U_grave.glif</string>
     <key>Uhungarumlaut</key>
@@ -716,6 +718,8 @@
     <string>ucircumflex.glif</string>
     <key>udieresis</key>
     <string>udieresis.glif</string>
+    <key>ubreve</key>
+    <string>ubreve.glif</string>
     <key>ugrave</key>
     <string>ugrave.glif</string>
     <key>uhungarumlaut</key>

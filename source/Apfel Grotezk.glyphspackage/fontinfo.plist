@@ -1,5 +1,5 @@
 {
-.appVersion = "3217";
+.appVersion = "3532";
 .formatVersion = 3;
 axes = (
 {
@@ -2351,6 +2351,10 @@ key = designerURL;
 value = "https://www.luigigorlero.com";
 },
 {
+key = licenseURL;
+value = "https://scripts.sil.org/OFL";
+},
+{
 key = manufacturers;
 values = (
 {
@@ -2362,10 +2366,6 @@ value = "© 2023, Luigi Gorlero & Collletttivo";
 {
 key = manufacturerURL;
 value = "https://collletttivo.it";
-},
-{
-key = licenseURL;
-value = "https://scripts.sil.org/OFL";
 },
 {
 key = vendorID;

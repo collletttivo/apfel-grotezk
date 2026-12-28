@@ -6,11 +6,17 @@ layerId = "8007C042-6FBA-4E49-99B8-8B738A4EBE86";
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = D1CE3E3F;
+};
 pos = (-86,0);
 ref = fraction;
 },
 {
 alignment = -1;
+attr = {
+identifier = 7C49F6EE;
+};
 pos = (8,0);
 ref = onesuperior;
 },
@@ -26,11 +32,17 @@ layerId = "ADDE491E-C0C4-4659-943C-53377B387F47";
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = 23FC0B25;
+};
 pos = (-72,0);
 ref = fraction;
 },
 {
 alignment = -1;
+attr = {
+identifier = 27C2E2A5;
+};
 pos = (16,0);
 ref = onesuperior;
 },
@@ -46,11 +58,17 @@ layerId = "0CF550E6-48ED-4BA5-8C66-195B58FED074";
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = 8857F80A;
+};
 pos = (-58,0);
 ref = fraction;
 },
 {
 alignment = -1;
+attr = {
+identifier = 89F118EE;
+};
 pos = (24,0);
 ref = onesuperior;
 },
@@ -66,11 +84,17 @@ layerId = m004;
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = 44D956B0;
+};
 pos = (-86,0);
 ref = fraction;
 },
 {
 alignment = -1;
+attr = {
+identifier = F5E146A2;
+};
 pos = (8,0);
 ref = onesuperior;
 },

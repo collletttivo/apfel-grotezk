@@ -111,11 +111,17 @@ ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = 7B960786;
+};
 pos = (538,0);
 ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = E1696E32;
+};
 pos = (270,0);
 ref = t;
 }
@@ -130,11 +136,17 @@ ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = 8DEEF5B0;
+};
 pos = (620,0);
 ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = 2C1D72E2;
+};
 pos = (316,0);
 ref = t;
 }
@@ -149,11 +161,17 @@ ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = EA1F9675;
+};
 pos = (740,0);
 ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = 9F67FEB4;
+};
 pos = (372,0);
 ref = t;
 }
@@ -268,11 +286,17 @@ ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = B8C5E904;
+};
 pos = (538,0);
 ref = t;
 },
 {
 alignment = -1;
+attr = {
+identifier = 2F68A099;
+};
 pos = (270,0);
 ref = t;
 }

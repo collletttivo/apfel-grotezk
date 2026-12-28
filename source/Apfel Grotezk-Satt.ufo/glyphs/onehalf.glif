@@ -3,8 +3,8 @@
   <advance width="676"/>
   <unicode hex="00BD"/>
   <outline>
-    <component base="fraction" xOffset="-58" identifier="50F160ED"/>
-    <component base="onesuperior" xOffset="24" identifier="4923A202"/>
+    <component base="fraction" xOffset="-58" identifier="8857F80A"/>
+    <component base="onesuperior" xOffset="24" identifier="89F118EE"/>
     <component base="twosuperior" xOffset="372" yOffset="-346"/>
   </outline>
   <lib>
@@ -13,12 +13,12 @@
       <string>=|+4</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>4923A202</key>
+        <key>8857F80A</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>
         </dict>
-        <key>50F160ED</key>
+        <key>89F118EE</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

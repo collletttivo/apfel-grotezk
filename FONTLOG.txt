@@ -13,16 +13,27 @@ at collletttivo@gmail.com
 
 ChangeLog
 
+19 Dec 2026 (v.2.100) Siarhiej Lisoŭski
+- Added Ŭ ŭ (Ubreve, ubreve; U+016C, U+016D) for Belarusian Latin (Łacinka),
+  composed from the existing U/u and breve
+- Brukt: breve is now the Regular breve with two holes; affects ˘ Ă ă Ğ ğ Ŭ ŭ
+- All other glyphs unchanged from v2.000
+
 31 Nov 2019 (v.1.000) Collletttivo
 - Initial release
 
 Acknowledgements
 
-If you make modifications be sure to add your name (N), 
-email (E), web-address (if you have one) (W) and 
+If you make modifications be sure to add your name (N),
+email (E), web-address (if you have one) (W) and
 description (D). This list is in alphabetical order.
 
 N: Luigi Gorlero
 E: gorliluigi@gmail.com
 W: https://www.luigigorlero.com
 D: Principle designer, typeface development
+
+N: Siarhiej Lisoŭski
+E: yo@lisouski.com
+W: https://lisouski.com
+D: Contributor, Ŭ ŭ for Belarusian Latin (Łacinka)

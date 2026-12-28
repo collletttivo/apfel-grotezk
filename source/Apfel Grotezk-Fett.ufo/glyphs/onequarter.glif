@@ -3,9 +3,9 @@
   <advance width="672"/>
   <unicode hex="00BC"/>
   <outline>
-    <component base="onesuperior" xOffset="16" identifier="A52925E6"/>
-    <component base="fraction" xOffset="-72" identifier="A2924739"/>
-    <component base="foursuperior" xOffset="364" yOffset="-338" identifier="8C0A8BCC"/>
+    <component base="onesuperior" xOffset="16" identifier="F6E515A0"/>
+    <component base="fraction" xOffset="-72" identifier="186D5303"/>
+    <component base="foursuperior" xOffset="364" yOffset="-338" identifier="175F5908"/>
   </outline>
   <lib>
     <dict>
@@ -15,17 +15,17 @@
       <string>onehalf</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>8C0A8BCC</key>
+        <key>175F5908</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>
         </dict>
-        <key>A2924739</key>
+        <key>186D5303</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>
         </dict>
-        <key>A52925E6</key>
+        <key>F6E515A0</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

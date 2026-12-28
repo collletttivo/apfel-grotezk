@@ -3,7 +3,7 @@
 <plist version="1.0">
   <dict>
     <key>com.schriftgestaltung.appVersion</key>
-    <string>3217</string>
+    <string>3532</string>
     <key>com.schriftgestaltung.axes</key>
     <array>
       <dict>
@@ -30,12 +30,6 @@
     <integer>1</integer>
     <key>com.schriftgestaltung.font.customParameters</key>
     <array>
-      <dict>
-        <key>name</key>
-        <string>Write lastChange</string>
-        <key>value</key>
-        <integer>0</integer>
-      </dict>
       <dict>
         <key>name</key>
         <string>Write DisplayStrings</string>
@@ -215,6 +209,7 @@
       <string>Uacute</string>
       <string>Ucircumflex</string>
       <string>Udieresis</string>
+      <string>Ubreve</string>
       <string>Ugrave</string>
       <string>Uhungarumlaut</string>
       <string>Umacron</string>
@@ -323,6 +318,7 @@
       <string>uacute</string>
       <string>ucircumflex</string>
       <string>udieresis</string>
+      <string>ubreve</string>
       <string>ugrave</string>
       <string>uhungarumlaut</string>
       <string>umacron</string>

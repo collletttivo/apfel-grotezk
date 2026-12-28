@@ -8,6 +8,9 @@ layerId = "8007C042-6FBA-4E49-99B8-8B738A4EBE86";
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = FD4F10AD;
+};
 ref = l;
 },
 {
@@ -22,6 +25,9 @@ layerId = "ADDE491E-C0C4-4659-943C-53377B387F47";
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = B9567752;
+};
 ref = l;
 },
 {
@@ -36,6 +42,9 @@ layerId = "0CF550E6-48ED-4BA5-8C66-195B58FED074";
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = E8F57DE9;
+};
 ref = l;
 },
 {
@@ -50,6 +59,9 @@ layerId = m004;
 shapes = (
 {
 alignment = -1;
+attr = {
+identifier = 073836CA;
+};
 ref = l;
 },
 {

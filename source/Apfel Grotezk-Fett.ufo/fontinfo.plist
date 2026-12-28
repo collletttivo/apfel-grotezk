@@ -12,8 +12,6 @@
     <integer>-200</integer>
     <key>familyName</key>
     <string>Apfel Grotezk</string>
-    <key>italicAngle</key>
-    <integer>0</integer>
     <key>openTypeHeadCreated</key>
     <string>2022/08/01 10:00:35</string>
     <key>openTypeHheaAscender</key>
@@ -32,8 +30,6 @@
     <string>© 2023, Luigi Gorlero &amp; Collletttivo</string>
     <key>openTypeNameManufacturerURL</key>
     <string>https://collletttivo.it</string>
-    <key>openTypeNamePreferredSubfamilyName</key>
-    <string>Fett</string>
     <key>openTypeOS2Selection</key>
     <array>
       <integer>7</integer>
@@ -90,8 +86,6 @@
       <integer>148</integer>
       <integer>140</integer>
     </array>
-    <key>styleMapFamilyName</key>
-    <string>Apfel Grotezk</string>
     <key>styleMapStyleName</key>
     <string>bold</string>
     <key>styleName</key>
@@ -101,7 +95,7 @@
     <key>versionMajor</key>
     <integer>2</integer>
     <key>versionMinor</key>
-    <integer>0</integer>
+    <integer>100</integer>
     <key>xHeight</key>
     <integer>500</integer>
   </dict>

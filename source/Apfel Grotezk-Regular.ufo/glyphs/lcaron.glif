@@ -3,7 +3,7 @@
   <advance width="280"/>
   <unicode hex="013E"/>
   <outline>
-    <component base="l" identifier="AD66CC98"/>
+    <component base="l" identifier="FD4F10AD"/>
     <component base="caroncomb.alt" xOffset="-116"/>
   </outline>
   <lib>
@@ -12,7 +12,7 @@
       <string>l</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>AD66CC98</key>
+        <key>FD4F10AD</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

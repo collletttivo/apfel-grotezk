@@ -3,8 +3,8 @@
   <advance width="846"/>
   <outline>
     <component base="t"/>
-    <component base="t" xOffset="538" identifier="8A17A202"/>
-    <component base="t" xOffset="270" identifier="4DFCC7A8"/>
+    <component base="t" xOffset="538" identifier="7B960786"/>
+    <component base="t" xOffset="270" identifier="E1696E32"/>
   </outline>
   <lib>
     <dict>
@@ -14,12 +14,12 @@
       <string>t</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>4DFCC7A8</key>
+        <key>7B960786</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>
         </dict>
-        <key>8A17A202</key>
+        <key>E1696E32</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

@@ -3,7 +3,7 @@
   <advance width="664"/>
   <unicode hex="010F"/>
   <outline>
-    <component base="d" identifier="52E0AA7A"/>
+    <component base="d" identifier="A0C5A19D"/>
     <component base="caroncomb.alt" xOffset="268"/>
   </outline>
   <lib>
@@ -14,7 +14,7 @@
       <string>lcaron</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>52E0AA7A</key>
+        <key>A0C5A19D</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

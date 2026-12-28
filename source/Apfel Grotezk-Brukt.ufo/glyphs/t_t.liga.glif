@@ -3,7 +3,7 @@
   <advance width="578"/>
   <outline>
     <component base="t"/>
-    <component base="t" xOffset="270" identifier="AD748494"/>
+    <component base="t" xOffset="270" identifier="EB388E17"/>
   </outline>
   <lib>
     <dict>
@@ -13,7 +13,7 @@
       <string>t</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>AD748494</key>
+        <key>EB388E17</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>
